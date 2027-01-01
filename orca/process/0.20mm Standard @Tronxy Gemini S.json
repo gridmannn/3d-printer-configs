@@ -1,0 +1,37 @@
+{
+	"brim_type": "no_brim",
+	"compatible_printers": [
+		"Tronxy Gemini S 0.4 nozzle"
+	],
+	"default_acceleration": "800",
+	"enable_support": "1",
+	"from": "User",
+	"inherits": "0.20mm Standard @MyMarlin",
+	"initial_layer_acceleration": "300",
+	"initial_layer_infill_speed": "30",
+	"initial_layer_speed": "30",
+	"inner_wall_acceleration": "700",
+	"inner_wall_speed": "60",
+	"name": "0.20mm Standard @Tronxy Gemini S",
+	"outer_wall_acceleration": "500",
+	"outer_wall_speed": "45",
+	"print_extruder_id": [
+		"1"
+	],
+	"print_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"print_settings_id": "0.20mm Standard @Tronxy Gemini S",
+	"skirt_distance": "3",
+	"skirt_loops": "1",
+	"sparse_infill_pattern": "adaptivecubic",
+	"support_style": "tree_slim",
+	"support_type": "tree(auto)",
+	"top_shell_layers": "3",
+	"top_surface_acceleration": "500",
+	"version": "2.4.0.2",
+	"support_top_z_distance": "0.25",
+	"support_interface_top_layers": "2",
+	"support_interface_spacing": "0.5",
+	"support_object_xy_distance": "0.8"
+}

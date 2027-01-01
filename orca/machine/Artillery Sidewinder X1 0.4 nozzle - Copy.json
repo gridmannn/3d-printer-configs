@@ -1,0 +1,28 @@
+{
+	"from": "User",
+	"inherits": "Artillery Sidewinder X1 0.4 nozzle",
+	"name": "Artillery Sidewinder X1 0.4 nozzle - Copy",
+	"gcode_flavor": "klipper",
+	"host_type": "klipper",
+	"print_host": "10.0.0.4:81",
+	"machine_max_acceleration_x": [
+		"1500",
+		"1500"
+	],
+	"machine_max_acceleration_y": [
+		"1500",
+		"1500"
+	],
+	"machine_max_speed_z": [
+		"50",
+		"50"
+	],
+	"printer_extruder_id": [
+		"1"
+	],
+	"printer_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"printer_settings_id": "Artillery Sidewinder X1 0.4 nozzle - Copy",
+	"version": "2.4.0.2"
+}

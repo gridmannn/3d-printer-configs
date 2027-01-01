@@ -1,0 +1,33 @@
+{
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_max_volumetric_speed": [
+		"14"
+	],
+	"filament_retract_when_changing_layer": [
+		"1"
+	],
+	"filament_retraction_length": [
+		"0.5"
+	],
+	"filament_retraction_speed": [
+		"35"
+	],
+	"filament_settings_id": [
+		"Artillery Generic PLA - Copy"
+	],
+	"filament_z_hop": [
+		"0.4"
+	],
+	"filament_z_hop_types": [
+		"Normal Lift"
+	],
+	"from": "User",
+	"inherits": "Artillery Generic PLA",
+	"name": "Artillery Generic PLA - Copy",
+	"nozzle_temperature": [
+		"190"
+	],
+	"version": "2.4.0.2"
+}

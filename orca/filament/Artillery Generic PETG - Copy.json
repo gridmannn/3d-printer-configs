@@ -1,0 +1,22 @@
+{
+    "filament_settings_id": [
+        "Artillery Generic PETG - Copy"
+    ],
+    "from": "User",
+    "hot_plate_temp": [
+        "70"
+    ],
+    "hot_plate_temp_initial_layer": [
+        "70"
+    ],
+    "inherits": "Artillery Generic PETG",
+    "is_custom_defined": "0",
+    "name": "Artillery Generic PETG - Copy",
+    "nozzle_temperature": [
+        "222"
+    ],
+    "nozzle_temperature_initial_layer": [
+        "222"
+    ],
+    "version": "2.3.1.10"
+}

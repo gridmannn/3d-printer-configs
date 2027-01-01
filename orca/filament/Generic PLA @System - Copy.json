@@ -1,0 +1,27 @@
+{
+	"compatible_printers": [
+		"Elegoo Neptune 3 Pro (Klipper) 0.4 nozzle"
+	],
+	"filament_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"filament_settings_id": [
+		"Generic PLA @System - Copy"
+	],
+	"from": "User",
+	"hot_plate_temp": [
+		"60"
+	],
+	"hot_plate_temp_initial_layer": [
+		"60"
+	],
+	"inherits": "Generic PLA @System",
+	"name": "Generic PLA @System - Copy",
+	"nozzle_temperature": [
+		"190"
+	],
+	"nozzle_temperature_initial_layer": [
+		"190"
+	],
+	"version": "2.4.0.3"
+}

@@ -1,0 +1,16 @@
+{
+	"type": "filament",
+	"from": "User",
+	"inherits": "Elegoo PLA @EN3 Series",
+	"name": "gridmannn PLA @Elegoo Neptune 3 Pro 0.4 nozzle",
+	"filament_settings_id": [
+		"gridmannn PLA @Elegoo Neptune 3 Pro 0.4 nozzle"
+	],
+	"enable_pressure_advance": [
+		"1"
+	],
+	"pressure_advance": [
+		"0"
+	],
+	"version": "2.4.0.2"
+}

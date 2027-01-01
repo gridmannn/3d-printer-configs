@@ -1,0 +1,28 @@
+{
+	"from": "User",
+	"fuzzy_skin_point_distance": "0.6",
+	"inherits": "Untitled",
+	"initial_layer_infill_speed": "50",
+	"inner_wall_acceleration": "1000",
+	"name": ".20mm_Standard@gridmannn_100_infill",
+	"print_extruder_id": [
+		"1"
+	],
+	"print_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"print_settings_id": ".20mm_Standard@gridmannn_100_infill",
+	"resolution": "0.012",
+	"sparse_infill_density": "100%",
+	"sparse_infill_pattern": "gyroid",
+	"support_on_build_plate_only": "1",
+	"support_style": "organic",
+	"support_type": "tree(manual)",
+	"travel_acceleration": "1000",
+	"version": "0.0.0.0",
+	"wall_loops": "6",
+	"support_top_z_distance": "0.25",
+	"support_interface_top_layers": "2",
+	"support_interface_spacing": "0.5",
+	"support_object_xy_distance": "0.8"
+}

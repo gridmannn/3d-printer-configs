@@ -1,0 +1,28 @@
+{
+	"type": "process",
+	"from": "User",
+	"inherits": "0.20mm Standard @MyMarlin",
+	"name": "0.20mm Standard @Tronxy Gemini S Duplicate",
+	"print_settings_id": "0.20mm Standard @Tronxy Gemini S Duplicate",
+	"compatible_printers": [
+		"Tronxy Gemini S Duplicate 0.4 nozzle"
+	],
+	"default_acceleration": "800",
+	"initial_layer_acceleration": "300",
+	"inner_wall_acceleration": "700",
+	"outer_wall_acceleration": "500",
+	"top_surface_acceleration": "500",
+	"travel_acceleration": "1000",
+	"initial_layer_speed": "30",
+	"initial_layer_infill_speed": "30",
+	"outer_wall_speed": "45",
+	"inner_wall_speed": "60",
+	"wall_loops": "4",
+	"skirt_distance": "3",
+	"skirt_loops": "2",
+	"version": "2.4.0.2",
+	"support_top_z_distance": "0.25",
+	"support_interface_top_layers": "2",
+	"support_interface_spacing": "0.5",
+	"support_object_xy_distance": "0.8"
+}

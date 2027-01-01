@@ -1,0 +1,17 @@
+{
+	"from": "User",
+	"host_type": "moonraker",
+	"inherits": "Artillery Sidewinder X1 0.4 nozzle",
+	"machine_end_gcode": "END_PRINT",
+	"machine_start_gcode": "START_PRINT BED_TEMP=[bed_temperature_initial_layer_single] EXTRUDER_TEMP=[nozzle_temperature_initial_layer]",
+	"name": "Artillery Sidewinder X1 0.4 nozzle - Custom",
+	"print_host": "10.0.0.4:81",
+	"printer_extruder_id": [
+		"1"
+	],
+	"printer_extruder_variant": [
+		"Direct Drive Standard"
+	],
+	"printer_settings_id": "Artillery Sidewinder X1 0.4 nozzle - Custom",
+	"version": "2.3.1.10"
+}

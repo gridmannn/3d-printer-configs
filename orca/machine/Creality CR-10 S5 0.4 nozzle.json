@@ -1,0 +1,133 @@
+{
+	"change_filament_gcode": "PAUSE",
+	"deretraction_speed": [
+		"40",
+		"40",
+		"40"
+	],
+	"from": "User",
+	"gcode_flavor": "klipper",
+	"inherits": "MyMarlin 0.4 nozzle",
+	"machine_end_gcode": "PRINT_END ; Klipper macro: retract, raise, present, heaters/fan off",
+	"machine_max_acceleration_extruding": [
+		"2500",
+		"2500",
+		"2500",
+		"2500",
+		"2500",
+		"2500"
+	],
+	"machine_max_acceleration_travel": [
+		"2500",
+		"2500",
+		"2500",
+		"2500",
+		"2500",
+		"2500"
+	],
+	"machine_max_acceleration_x": [
+		"1200",
+		"2500",
+		"2500",
+		"2500",
+		"2500",
+		"2500"
+	],
+	"machine_max_acceleration_y": [
+		"1200",
+		"2500",
+		"2500",
+		"2500",
+		"2500",
+		"2500"
+	],
+	"machine_max_acceleration_z": [
+		"100",
+		"100",
+		"100",
+		"100",
+		"100",
+		"100"
+	],
+	"machine_max_speed_e": [
+		"25",
+		"25",
+		"25",
+		"25",
+		"25",
+		"25"
+	],
+	"machine_max_speed_x": [
+		"300",
+		"300",
+		"300",
+		"300",
+		"300",
+		"300"
+	],
+	"machine_max_speed_y": [
+		"300",
+		"300",
+		"300",
+		"300",
+		"300",
+		"300"
+	],
+	"machine_max_speed_z": [
+		"5",
+		"5",
+		"5",
+		"5",
+		"5",
+		"5"
+	],
+	"machine_pause_gcode": "PAUSE",
+	"machine_start_gcode": "M140 S0 ; bed is on its own AC controller - never heated or waited on (stops Orca auto-adding M190)\nM117 Bed ctrl to [bed_temperature_initial_layer_single]C ; reminder on LCD\nPRINT_START EXTRUDER=[nozzle_temperature_initial_layer] ; Klipper: home, heat nozzle, purge",
+	"name": "Creality CR-10 S5 0.4 nozzle",
+	"print_host": "10.0.0.160",
+	"print_host_webui": "http://10.0.0.160",
+	"printable_area": [
+		"0x0",
+		"500x0",
+		"500x500",
+		"0x500"
+	],
+	"printable_height": "500",
+	"printer_extruder_id": [
+		"1",
+		"1",
+		"1"
+	],
+	"printer_extruder_variant": [
+		"Direct Drive Standard",
+		"Direct Drive High Flow",
+		"Direct Drive Extra High Flow"
+	],
+	"printer_settings_id": "Creality CR-10 S5 0.4 nozzle",
+	"retraction_length": [
+		"5",
+		"5",
+		"5"
+	],
+	"retraction_minimum_travel": [
+		"2",
+		"2",
+		"2"
+	],
+	"retraction_speed": [
+		"40",
+		"40",
+		"40"
+	],
+	"version": "2.4.0.2",
+	"wipe": [
+		"1",
+		"1",
+		"1"
+	],
+	"z_hop": [
+		"0.2",
+		"0.2",
+		"0.2"
+	]
+}
